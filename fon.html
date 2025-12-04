@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sistema de Registro de Ocorrências – Polícia de Pernambuco</title>
+  <style>
+    :root{--accent:#00aaff;--muted:#94a3b8}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0c1424;color:#eef3fb}
+    header{padding:30px 20px;text-align:center}
+    h1{margin:0;font-size:2.2rem}
+    p.lead{margin-top:10px;color:var(--muted);font-size:1.1rem}
+    .hero{max-width:950px;margin:40px auto;padding:20px;text-align:center}
+    .card{background:rgba(255,255,255,0.03);padding:30px;border-radius:14px;border:1px solid rgba(255,255,255,0.05);box-shadow:0 0 25px rgba(0,0,0,0.4)}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:25px}
+    .feature{background:rgba(255,255,255,0.02);padding:18px;border-radius:10px;border:1px solid rgba(255,255,255,0.06)}
+    .feature h3{margin:0 0 6px;font-size:1.05rem}
+    .feature p{margin:0;color:var(--muted)}
+    a.btn{display:inline-block;margin-top:28px;background:var(--accent);color:#002233;padding:14px 20px;border-radius:10px;font-size:1.05rem;text-decoration:none;font-weight:bold}
+    footer{text-align:center;margin-top:40px;padding:20px;color:var(--muted);font-size:0.9rem}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sistema Digital de Registro de Ocorrências</h1>
+    <p class="lead">Apresentação oficial — Polícia Militar de Pernambuco</p>
+  </header>
+
+  <section class="hero">
+    <div class="card">
+      <h2>Modernização no atendimento ao cidadão</h2>
+      <p>O novo Sistema Digital de Registro de Ocorrências da Polícia de Pernambuco permite que o cidadão inicie o relato de forma rápida e direta através de um chatbot no Telegram. O objetivo é agilizar o atendimento e otimizar o fluxo de informações para as equipes policiais.</p>
+
+      <div class="features">
+        <div class="feature">
+          <h3>📱 Acesso Rápido</h3>
+          <p>O chatbot funciona 24h por dia e pode ser acessado de qualquer dispositivo.</p>
+        </div>
+        <div class="feature">
+          <h3>🛡️ Segurança</h3>
+          <p>As informações são tratadas com segurança e acessíveis apenas por equipes autorizadas.</p>
+        </div>
+        <div class="feature">
+          <h3>⚡ Agilidade</h3>
+          <p>O sistema organiza automaticamente todos os dados enviados pelo cidadão.</p>
+        </div>
+        <div class="feature">
+          <h3>🎯 Praticidade</h3>
+          <p>Não é necessário instalar aplicativo adicional — basta usar o Telegram.</p>
+        </div>
+      </div>
+
+      <a class="btn" href="https://t.me/DelegaciaAdmin_bot" target="_blank" rel="noopener">Acessar o Chatbot no Telegram</a>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="ano"></span> Polícia de Pernambuco — Sistema Digital de Ocorrências
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
